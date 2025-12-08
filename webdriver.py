@@ -1,10 +1,7 @@
-from selenium import webdriver
-from selenium.webdriver.common.by import By
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.chrome.options import Options
-from webdriver_manager.chrome import ChromeDriverManager
-import time
+from selenium import webdriver from selenium.webdriver.common.by import By from 
+selenium.webdriver.support.ui import WebDriverWait from selenium.webdriver.support import 
+expected_conditions as EC from selenium.webdriver.chrome.options import Options from 
+webdriver_manager.chrome import ChromeDriverManager import time
 
 class SeleniumCrawler:
     def __init__(self, headless=True):
@@ -113,3 +110,4 @@ def selenium_basic_example():
 
 # 실행
 selenium_basic_example()
+# 345678987654345t6y7654345678765456y7y65435676543
